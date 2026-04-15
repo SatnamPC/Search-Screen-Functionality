@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="selected_text">ਸਾਰਿਆਂ ਨੂੰ ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਇਹ ਕਰੈਕਟ ਐਜੂਟੈਕ ਹੈ। ਅੱਜ, ਅਸੀਂ ਜੈੱਟਪੈਕ ਕੰਪੋਜ਼ ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਆਪਣੀ ਐਂਡਰਾਇਡ ਐਪਲੀਕੇਸ਼ਨ ਦੀ ਭਾਸ਼ਾ ਬਦਲਣ ਦਾ ਸਭ ਤੋਂ ਵਧੀਆ ਅਤੇ ਆਸਾਨ ਤਰੀਕਾ ਦੇਖਣ ਜਾ ਰਹੇ ਹਾਂ।</string>
+    <string name="italian_button_label">Italian</string>
+    <string name="english_button_label">English</string>
+    <string name="punjabi_button_label">Punjabi</string>
+
+    <string-array name="str_language_menu_list">
+        <item>@string/english_button_label</item>
+        <item>@string/italian_button_label</item>
+        <item>@string/punjabi_button_label</item>
+    </string-array>
+</resources>

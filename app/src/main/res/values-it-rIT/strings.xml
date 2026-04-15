@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="italian_button_label">Italiano</string>
+    <string name="english_button_label">Inglese</string>
+    <string name="punjabi_button_label">Punjabi</string>
+    <string name="selected_text">Γεια σε όλους, είμαι ο Correct EduTech. Σήμερα, θα δούμε τον καλύτερο και ευκολότερο τρόπο για να αλλάξουμε τη γλώσσα της εφαρμογής μας Android χρησιμοποιώντας το jetpack compose.</string>
+
+    <string-array name="str_language_menu_list">
+        <item>@string/english_button_label</item>
+        <item>@string/italian_button_label</item>
+        <item>@string/punjabi_button_label</item>
+    </string-array>
+</resources>
